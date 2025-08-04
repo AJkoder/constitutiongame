@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <img src="background.png.jpg" alt="Background Image">
+    </div>
+    <header>
+        <img src="gamename.png" alt="Game Name">
+    </header>
+    <main>
+        <section class="description">
+            <h2>Reviews</h2>
+            <p><i>Hear from players who’ve embarked on their constitutional journey with us:
+                Join the community of learners who’ve discovered a new way to engage with the Indian Constitution. Your feedback matters—play, learn, and share your thoughts with us!</i></p>
+            <div id="reviews-container">
+                <!-- Reviews will be displayed here -->
+            </div>
+        </section>
+        <section class="leave-review">
+            <h3>Leave a Review</h3>
+            <input id="review-input" type="text" placeholder="Your Review Here">
+            <input id="name-input" type="text" placeholder="Your Name Here">
+            <button id="submit-review-btn">Submit Review</button>
+        </section>
+        <section class="go-back">
+            <button onclick="location.href='index.html'">GO BACK TO HOME PAGE</button>
+        </section>
+        <section class="play-now">
+            <button id="play-now-btn" onclick="location.href='https://namanyadav.itch.io/citizenconstitution'">PLAY NOW</button>
+        </section>
+    </main>
+
+
+    <script>
+        // Get the reviews container element
+        const reviewsContainer = document.getElementById('reviews-container');
+
+        // Get the review input elements
+        const reviewInput = document.getElementById('review-input');
+        const nameInput = document.getElementById('name-input');
+
+        // Get the submit review button
+        const submitReviewBtn = document.getElementById('submit-review-btn');
+
+        // Add an event listener to the submit review button
+        submitReviewBtn.addEventListener('click', () => {
+            // Get the review text and author name
+            const reviewText = reviewInput.value;
+            const authorName = nameInput.value;
+
+            // Create a new review element
+            const reviewElement = document.createElement('blockquote');
+            reviewElement.innerHTML = `
+                <p>${reviewText}</p>
+                <cite>${authorName}</cite>
+            `;
+
+            // Add the review element to the reviews container
+            reviewsContainer.appendChild(reviewElement);
+
+            // Clear the review input fields
+            reviewInput.value = '';
+            nameInput.value = '';
+        });
+    </script>
+</body>
+</html>

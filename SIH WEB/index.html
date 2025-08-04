@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <img src="background.png.jpg" alt="Background Image">
+    </div>
+    <header>
+        <img src="gamename.png" alt="Game Name">
+    </header>
+    <main>
+        <section class="description">
+            <h2>About the Game</h2>
+            <p>"Citizen and Constitution" is an interactive gamified platform designed to spread constitutional literacy among citizens of all ages. Dive into the intricacies of the Constitution of India through engaging and thought-provoking challenges, quizzes, and games. Our platform simplifies complex legal language, making it accessible and enjoyable for everyone.</p>
+        </section>
+        <section class="sections">
+            <button class="section-btn" onclick="location.href='features.html'">Features</button>
+            <button class="section-btn" onclick="location.href='how-to-play.html'">How to Play</button>
+            <button class="section-btn" onclick="location.href='screenshots.html'">Screenshots</button>
+            <button class="section-btn" onclick="location.href='reviews.html'">Reviews</button>
+        </section>
+        <section class="login">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button id="login-btn">Login</button>
+        </section>
+        <section class="play-now">
+            <button id="play-now-btn" onclick="location.href='https://namanyadav.itch.io/citizenconstitution'">PLAY NOW</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

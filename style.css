@@ -80,18 +80,7 @@ main {
     margin-bottom: 20px;
 }
 
-#login-btn {
-    background-color: #1e0b02;
-    color: #fff;
-    border: none;
-    padding: 10px 20px;
-    font-size: 16px;
-    cursor: pointer;
-}
 
-#login-btn:hover {
-    background-color: #555;
-}
 
 .play-now {
     text-align: center;
@@ -99,8 +88,8 @@ main {
 }
 
 #play-now-btn {
-    background-color: #1e0b02;
-    color: #fff;
+    background-color: yellow;
+    color: black;
     border: none;
     padding: 10px 20px;
     font-size: 18px;
